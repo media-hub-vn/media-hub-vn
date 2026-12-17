@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there, I'm Tran Buu Linh 👋
 
-<!--
-**media-hub-vn/media-hub-vn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **E-commerce Operations & Data Specialist** based in Ho Chi Minh City, Vietnam, transitioning into **AI Data Specialist - Vietnamese** roles. I combine strong attention to detail, native Vietnamese linguistic understanding, and practical automation skills to ensure high-quality, structured data.
 
-Here are some ideas to get you started:
+#### 🔍 Core Strengths
+- **Data Quality & Standardization:** Managing multi-brand product catalogs, SKU matrix transformations, and bulk data cleanup.
+- **Compliance & Verification:** Auditing brand authorization documents, IP compliance, and electronic signatures (DocuSign) with strict accuracy.
+- **Process Automation:** Building internal tools and automated workflows to eliminate repetitive manual tasks using **Google Sheets/Excel** (LET, LAMBDA, REGEX, QUERY) and **Python** (image & data processing).
+- **Language & Content:** Native Vietnamese speaker experienced in customer-centric communication and structured content creation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tools & Technologies
+- **Data & Spreadsheets:** Google Sheets (Advanced Formulas & Apps Script), Microsoft Excel, MISA ERP
+- **Automation & Scripting:** Python (`Pillow`, `rembg`), HTML/CSS
+- **Platforms:** Shopee, Haravan, TikTok Shop, GitHub
+
+#### 📌 Featured Project
+- **[cong-cu-anh](https://github.com/media-hub-vn/cong-cu-anh):** Internal web-based tool designed to streamline bulk product image processing and framing for e-commerce operations.
